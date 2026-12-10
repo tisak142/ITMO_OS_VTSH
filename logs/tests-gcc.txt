@@ -1,0 +1,34 @@
+test_absolute_path_and_arguments (test_vtsh.VtshTests.test_absolute_path_and_arguments) ... ok
+test_adjacent_operators (test_vtsh.VtshTests.test_adjacent_operators) ... ok
+test_and_failure (test_vtsh.VtshTests.test_and_failure) ... ok
+test_and_success (test_vtsh.VtshTests.test_and_success) ... ok
+test_cd_changes_parent_directory (test_vtsh.VtshTests.test_cd_changes_parent_directory) ... ok
+test_cd_home_and_errors (test_vtsh.VtshTests.test_cd_home_and_errors) ... ok
+test_child_inherits_stdin (test_vtsh.VtshTests.test_child_inherits_stdin) ... ok
+test_empty_input_and_eof (test_vtsh.VtshTests.test_empty_input_and_eof) ... ok
+test_environment (test_vtsh.VtshTests.test_environment) ... ok
+test_exit (test_vtsh.VtshTests.test_exit) ... ok
+test_interactive_prompt_and_ctrl_d (test_vtsh.VtshTests.test_interactive_prompt_and_ctrl_d) ... ok
+test_long_and_or_chains (test_vtsh.VtshTests.test_long_and_or_chains) ... ok
+test_long_line (test_vtsh.VtshTests.test_long_line) ... ok
+test_many_arguments (test_vtsh.VtshTests.test_many_arguments) ... ok
+test_many_commands (test_vtsh.VtshTests.test_many_commands) ... ok
+test_missing_command (test_vtsh.VtshTests.test_missing_command) ... ok
+test_mixed_chains_keep_last_executed_status (test_vtsh.VtshTests.test_mixed_chains_keep_last_executed_status) ... ok
+test_no_implicit_system_shell (test_vtsh.VtshTests.test_no_implicit_system_shell) ... ok
+test_non_executable (test_vtsh.VtshTests.test_non_executable) ... ok
+test_nul_byte (test_vtsh.VtshTests.test_nul_byte) ... ok
+test_or_failure (test_vtsh.VtshTests.test_or_failure) ... ok
+test_or_success (test_vtsh.VtshTests.test_or_success) ... ok
+test_path_search (test_vtsh.VtshTests.test_path_search) ... ok
+test_semicolon (test_vtsh.VtshTests.test_semicolon) ... ok
+test_signal_status (test_vtsh.VtshTests.test_signal_status) ... ok
+test_skipped_command_has_no_side_effect (test_vtsh.VtshTests.test_skipped_command_has_no_side_effect) ... ok
+test_statuses (test_vtsh.VtshTests.test_statuses) ... ok
+test_syntax_errors_do_not_execute_partial_plan (test_vtsh.VtshTests.test_syntax_errors_do_not_execute_partial_plan) ... ok
+test_whitespace_and_no_final_newline (test_vtsh.VtshTests.test_whitespace_and_no_final_newline) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 5.204s
+
+OK
